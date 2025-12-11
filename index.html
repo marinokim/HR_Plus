@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR+.Inc - Global Sourcing & Brand Builder</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><img src="images/logo_hrplus.png" alt="HR+ Inc"></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#business" class="nav-link">Business</a></li>
+                <li><a href="#brands" class="nav-link">Brands</a></li>
+                <li><a href="#partners" class="nav-link">Partners</a></li>
+                <li><button class="nav-btn" onclick="location.href='#contact'">Contact Us</button></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Daily Life<br>Value Creator,<br><span class="highlight">HR+</span></h1>
+                <p>일상을 편리함을 더하다.<br>제조, 물류, 유통을 연결하는 혁신적인 솔루션.</p>
+                <a href="#business" class="cta-btn">Explore Business</a>
+            </div>
+            <div class="hero-image-area">
+                <div class="hero-slide active" style="background-image: url('images/office_bg.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/building_exterior.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/hero_slide_3.png');"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+            <div class="about-img">
+                <div class="about-slideshow">
+                    <div class="about-slide active"
+                        style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80');">
+                    </div>
+                    <div class="about-slide" style="background-image: url('images/about_slide_2.png');"></div>
+                    <div class="about-slide" style="background-image: url('images/about_slide_3.png');"></div>
+                </div>
+            </div>
+            <div class="about-text">
+                <p style="color:var(--primary-color); font-weight:700; margin-bottom:10px;">WHO WE ARE</p>
+                <h3>함께 성장하는<br>비즈니스 파트너</h3>
+                <p style="color:#666; margin-bottom:20px; line-height:1.7;">
+                    주식회사 하랑플러스는 고객의 삶에 실질적인 가치를 더하는 것을 목표로 2023년 설립되었습니다.
+                    대구 본사와 김포 물류센터를 기반으로 빠르고 효율적인 비즈니스를 전개합니다.
+                </p>
+                <ul class="about-points">
+                    <li><i class="fas fa-check-circle"></i> 김포 전용 물류센터 보유</li>
+                    <li><i class="fas fa-check-circle"></i> 글로벌 소싱 및 제조 파트너십</li>
+                    <li><i class="fas fa-check-circle"></i> 온/오프라인 통합 유통망 구축</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section id="business" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Business Areas</h2>
+            <p class="section-subtitle">하랑플러스만의 차별화된 역량으로 최상의 결과를 만듭니다.</p>
+
+            <div class="biz-grid">
+                <div class="biz-card">
+                    <div class="biz-icon"><i class="fas fa-truck-loading"></i></div>
+                    <h3>Logistics & Mfg</h3>
+                    <p>효율적인 재고 관리와 배송 시스템.<br>중국 OEM/ODM 제조를 통한 고품질 제품 생산.</p>
+                </div>
+                <div class="biz-card">
+                    <div class="biz-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Online Distribution</h3>
+                    <p>스마트스토어, 오픈마켓 등 다양한 온라인 채널 운영.<br>브랜드 가치를 극대화하는 마케팅 전략.</p>
+                </div>
+                <div class="biz-card">
+                    <div class="biz-icon"><i class="fas fa-building"></i></div>
+                    <h3>B2B & Promotion</h3>
+                    <p>기업 및 공공기관 대상 판촉물 납품.<br>대형마트 등 오프라인 유통 채널 확장.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brands" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Brands</h2>
+            <p class="section-subtitle">고객의 니즈를 충족시키는 자체 브랜드를 운영합니다.</p>
+
+            <div class="brand-grid">
+                <!-- Tem+ -->
+                <div class="brand-card" id="card-tem">
+                    <div class="brand-slideshow">
+                        <div class="brand-slide active" style="background-image: url('images/templus_thumb1.jpg');"
+                            data-sub="High Capacity Power" data-desc="대용량 보조배터리 10000mAh"></div>
+                        <div class="brand-slide" style="background-image: url('images/magsafe_thumb1.jpg');"
+                            data-sub="MagSafe Charging" data-desc="마그네틱 무선 충전 보조배터리 5000mAh"></div>
+                        <div class="brand-slide" style="background-image: url('images/temcook_thumb1.jpg');"
+                            data-sub="TemCook+" data-desc="스마트 도마 & 살균 케어 시스템"></div>
+                        <div class="brand-slide" style="background-image: url('images/temfan_thumb1.jpg');"
+                            data-sub="TemFan+" data-desc="저소음 무선 선풍기 & 서큘레이터"></div>
+                    </div>
+                    <div class="brand-overlay">
+                        <h3>Tem<sup>+</sup></h3>
+                        <p class="slide-sub">Smart Lifestyle Brand</p>
+                        <p class="slide-desc" style="font-size:0.95rem; opacity:0.8; margin-top:5px;">일상에 편리함을 더하다</p>
+                        <div class="brand-btn" onclick="location.href='products.html?category=tem'">Discover <i
+                                class="fas fa-arrow-right"></i></div>
+                    </div>
+                </div>
+                <!-- aromacos -->
+                <!-- aromacos -->
+                <div class="brand-card" id="card-aroma">
+                    <div class="brand-slideshow">
+                        <div class="brand-slide active" style="background-image: url('images/aroma_1_thumb1.jpg');"
+                            data-sub="Travel Kit" data-desc="여행용 아로마 5종 세트"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_ess_7_thumb1.jpg');"
+                            data-sub="Essence Collection" data-desc="프리미엄 에센스 7종"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_body_3_thumb1.jpg');"
+                            data-sub="Body Care" data-desc="퍼퓸 바디워시 & 로션 3종"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_hair_3_thumb1.jpg');"
+                            data-sub="Hair Care" data-desc="손상모 케어 샴푸 & 트리트먼트"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_hand_3_thumb1.jpg');"
+                            data-sub="Hand Care" data-desc="촉촉한 퍼퓸 핸드크림 3종"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_hand_50_thumb1.jpg');"
+                            data-sub="Daily Hand Care" data-desc="대용량 데일리 핸드크림"></div>
+                        <div class="brand-slide" style="background-image: url('images/aroma_diffuser_thumb1.jpg');"
+                            data-sub="Home Fragrance" data-desc="공간을 채우는 프리미엄 디퓨저"></div>
+                    </div>
+                    <div class="brand-overlay">
+                        <h3>aromacos</h3>
+                        <p class="slide-sub">Scent Cosmetic Solution</p>
+                        <p class="slide-desc" style="font-size:0.95rem; opacity:0.8; margin-top:5px;">향기로 완성하는 뷰티 루틴</p>
+                        <div class="brand-btn" onclick="location.href='products.html?category=aroma'">Discover <i
+                                class="fas fa-arrow-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Partners</h2>
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <!-- Original Set -->
+                    <div class="partner-item">NAVER</div>
+                    <div class="partner-item">LOTTE</div>
+                    <div class="partner-item">coupang</div>
+                    <div class="partner-item">Gmarket</div>
+                    <div class="partner-item">11st</div>
+                    <div class="partner-item">toss</div>
+                    <div class="partner-item">고려기프트</div>
+                    <div class="partner-item">T deal</div>
+                    <div class="partner-item">FAMILYSHOP</div>
+                    <div class="partner-item">EIDER</div>
+                    <div class="partner-item">K2</div>
+
+                    <!-- Duplicate Set for Infinite Scroll -->
+                    <div class="partner-item">NAVER</div>
+                    <div class="partner-item">LOTTE</div>
+                    <div class="partner-item">coupang</div>
+                    <div class="partner-item">Gmarket</div>
+                    <div class="partner-item">11st</div>
+                    <div class="partner-item">toss</div>
+                    <div class="partner-item">고려기프트</div>
+                    <div class="partner-item">T deal</div>
+                    <div class="partner-item">FAMILYSHOP</div>
+                    <div class="partner-item">EIDER</div>
+                    <div class="partner-item">K2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-map-grid">
+                <!-- Headquarter Box -->
+                <div class="map-card">
+                    <div class="map-visual">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3233.123456789!2d128.5!3d35.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z대구광역시!5e0!3m2!1sko!2skr!4v1600000000000"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="map-info">
+                        <h3>Headquarter</h3>
+                        <p class="addr-text">대구광역시 달서구 송현로 205, 418호</p>
+                        <p class="addr-sub">418, 205, Songhyeon-ro, Dalseo-gu, Daegu</p>
+                    </div>
+                </div>
+
+                <!-- Logistics Box -->
+                <div class="map-card">
+                    <div class="map-visual">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3161.1!2d126.6!3d37.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z경기도 김포시 대곶면 오니산로 161!5e0!3m2!1sko!2skr"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="map-info">
+                        <h3>Logistics Center</h3>
+                        <p class="addr-text">경기도 김포시 대곶면 오니산로 161, 가동</p>
+                        <p class="addr-sub">Ga-dong, 161, Onisan-ro, Daegot-myeon, Gimpo-si, Gyeonggi-do</p>
+                        <div class="contact-detail">
+                            <span><i class="fas fa-phone"></i> 0507-1336-1218</span>
+                            <span><i class="fas fa-envelope"></i> hrplus@hrplus.inc</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="#" class="footer-logo"><img src="images/logo_hrplus.png" alt="HR+ Inc"></a>
+            <div class="footer-info">
+                대표: 김창용 | 설립일: 2023년 2월 20일<br>
+                [본사] 대구광역시 달서구 송현로 205, 418호<br>
+                [물류] 경기도 김포시 대곶면 오니산로 161, 가동<br>
+                Tel: 0507-1336-1218 | Email: contact@hrplus.inc
+            </div>
+            <div class="footer-copy">
+                &copy; 2025 HR+.Inc. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal (Optional use) -->
+    <div id="imageModal" class="modal" style="display:none;"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

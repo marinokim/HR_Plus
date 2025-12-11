@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tem+ 보조배터리 상세정보</title>
+    <!-- Using same font -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            font-family: 'Pretendard', sans-serif;
+        }
+
+        .detail-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .detail-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .close-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+
+        .close-btn:hover {
+            background: rgba(0, 70, 255, 0.9);
+            /* Royal Blue hover */
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="close-btn" onclick="history.back()">
+        <i class="fas fa-times"></i> &times;
+    </button>
+
+    <div class="detail-container">
+        <!-- The Detail Image provided -->
+        <img src="images/templus_detail.jpg" alt="Tem+ Battery Detail" class="detail-image">
+    </div>
+
+</body>
+
+</html>
